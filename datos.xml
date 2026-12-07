@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="catalogo.xsl"?>
+<!DOCTYPE catalogo SYSTEM "catalogo.dtd">
+<catalogo tienda="JANCA WATCHES" moneda="DOP" actualizado="2026-12-06">
+  <producto id="JW-001" categoria="ProDiver" destacado="si">
+    <nombre>Invicta Pro Diver Automatic 8928OB</nombre>
+    <marca>Invicta</marca>
+    <modelo>8928OB</modelo>
+    <precio>6800.00</precio>
+    <stock>12</stock>
+    <garantia>12 meses en maquinaria</garantia>
+    <imagen>assets/img/watch-pro-diver.jpg</imagen>
+    <descripcion>Modelo clásico bicolor en acero y dorado con esfera azul. Ideal tanto para el día a día como para salidas formales.</descripcion>
+    <especificaciones>
+      <spec nombre="Movimiento">Automático NH35A</spec>
+      <spec nombre="Caja">40 mm acero bicolor</spec>
+      <spec nombre="Resistencia al agua">200 m</spec>
+    </especificaciones>
+  </producto>
+
+  <producto id="JW-002" categoria="Reserve" destacado="si">
+    <nombre>Invicta Reserve Bolt Zeus Magnum</nombre>
+    <marca>Invicta</marca>
+    <modelo>25209</modelo>
+    <precio>8000.00</precio>
+    <stock>4</stock>
+    <garantia>12 meses en maquinaria</garantia>
+    <imagen>assets/img/watch-bolt-zeus.jpg</imagen>
+    <descripcion>Reloj dorado de caja grande con el cable trenzado característico de la línea Bolt y doble lectura de hora.</descripcion>
+    <especificaciones>
+      <spec nombre="Movimiento">Cuarzo suizo doble</spec>
+      <spec nombre="Caja">52 mm acero dorado</spec>
+      <spec nombre="Resistencia al agua">200 m</spec>
+    </especificaciones>
+  </producto>
+
+  <producto id="JW-003" categoria="Cronografos" destacado="si">
+    <nombre>Invicta Coalition Forces Chrono</nombre>
+    <marca>Invicta</marca>
+    <modelo>22368</modelo>
+    <precio>7200.00</precio>
+    <stock>7</stock>
+    <garantia>12 meses en maquinaria</garantia>
+    <imagen>assets/img/watch-coalition.jpg</imagen>
+    <descripcion>Negro mate con detalles dorados que resaltan en la muñeca. Muy buscado por su estilo deportivo y elegante.</descripcion>
+    <especificaciones>
+      <spec nombre="Movimiento">Cuarzo suizo Ronda</spec>
+      <spec nombre="Caja">48 mm acero negro y oro</spec>
+      <spec nombre="Resistencia al agua">100 m</spec>
+    </especificaciones>
+  </producto>
+
+  <producto id="JW-004" categoria="Reserve" destacado="no">
+    <nombre>Invicta Reserve Venom Hybrid</nombre>
+    <marca>Invicta</marca>
+    <modelo>29640</modelo>
+    <precio>7800.00</precio>
+    <stock>5</stock>
+    <garantia>12 meses en maquinaria</garantia>
+    <imagen>assets/img/watch-venom.jpg</imagen>
+    <descripcion>Caja robusta en tono oro rosa con negro y correa cómoda de silicona. Pensado para quienes prefieren relojes llamativos.</descripcion>
+    <especificaciones>
+      <spec nombre="Movimiento">Cronógrafo suizo Z60</spec>
+      <spec nombre="Caja">53.7 mm acero inoxidable</spec>
+      <spec nombre="Resistencia al agua">1000 m</spec>
+    </especificaciones>
+  </producto>
+
+  <producto id="JW-005" categoria="Cronografos" destacado="no">
+    <nombre>Invicta Pro Diver XL Gold Green</nombre>
+    <marca>Invicta</marca>
+    <modelo>0073-XL</modelo>
+    <precio>7500.00</precio>
+    <stock>6</stock>
+    <garantia>12 meses en maquinaria</garantia>
+    <imagen>assets/img/invicta-xl.jpg</imagen>
+    <descripcion>Cronógrafo dorado con esfera verde esmeralda y fechador, entregado en su caja amarilla original Invicta.</descripcion>
+    <especificaciones>
+      <spec nombre="Movimiento">Cuarzo cronógrafo</spec>
+      <spec nombre="Caja">48 mm acero dorado</spec>
+      <spec nombre="Resistencia al agua">200 m</spec>
+    </especificaciones>
+  </producto>
+
+  <producto id="JW-006" categoria="Aviador" destacado="no">
+    <nombre>Invicta Specialty Classic Leather</nombre>
+    <marca>Invicta</marca>
+    <modelo>14876</modelo>
+    <precio>5200.00</precio>
+    <stock>10</stock>
+    <garantia>12 meses en maquinaria</garantia>
+    <imagen>assets/img/invicta-1.jpg</imagen>
+    <descripcion>Diseño limpio en acero cepillado, esfera negra con fecha y correa de piel negra. Cómodo para oficina o salidas casuales.</descripcion>
+    <especificaciones>
+      <spec nombre="Movimiento">Cuarzo japonés</spec>
+      <spec nombre="Caja">42 mm acero y correa piel</spec>
+      <spec nombre="Resistencia al agua">50 m</spec>
+    </especificaciones>
+  </producto>
+
+  <producto id="JW-007" categoria="Aviador" destacado="no">
+    <nombre>Invicta Russian Diver Steel</nombre>
+    <marca>Invicta</marca>
+    <modelo>17204</modelo>
+    <precio>5900.00</precio>
+    <stock>8</stock>
+    <garantia>12 meses en maquinaria</garantia>
+    <imagen>assets/img/invicta-box.jpg</imagen>
+    <descripcion>Caja en acero inoxidable con protector de corona roscada, números grandes de fácil lectura y estuche original incluido.</descripcion>
+    <especificaciones>
+      <spec nombre="Movimiento">Cuarzo japonés</spec>
+      <spec nombre="Caja">50 mm acero inoxidable</spec>
+      <spec nombre="Resistencia al agua">100 m</spec>
+    </especificaciones>
+  </producto>
+
+  <producto id="JW-008" categoria="ProDiver" destacado="no">
+    <nombre>Invicta Ocean Ghost Automatic</nombre>
+    <marca>Invicta</marca>
+    <modelo>27947</modelo>
+    <precio>6500.00</precio>
+    <stock>0</stock>
+    <garantia>12 meses en maquinaria</garantia>
+    <imagen>assets/img/watch-s1-rally.jpg</imagen>
+    <descripcion>Modelo automático con bisel negro numerado, esfera clara de alto contraste y brazalete sólido en tono oscuro.</descripcion>
+    <especificaciones>
+      <spec nombre="Movimiento">Automático japonés</spec>
+      <spec nombre="Caja">46 mm acero PVD oscuro</spec>
+      <spec nombre="Resistencia al agua">200 m</spec>
+    </especificaciones>
+  </producto>
+</catalogo>
